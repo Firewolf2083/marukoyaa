@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marukoya | Fresh & Affordable Maruya</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffde7;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #d4af37, #2e7d32);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+header img {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 42px;
+}
+
+/* NAV */
+nav {
+    background: #c9a227;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e8f5e9;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 1s forwards;
+}
+
+section:nth-child(even) {
+    background: #fff8c2;
+}
+
+h2 {
+    color: #2e7d32;
+    border-bottom: 3px solid #d4af37;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* PRODUCT LAYOUT */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.product-container img {
+    width: 300px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.product-container img:hover {
+    transform: scale(1.05);
+}
+
+.product-text {
+    flex: 1;
+}
+
+/* CUSTOMER SECTION */
+.customer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.customer-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.customer-card:hover {
+    transform: translateY(-5px);
+}
+
+.customer-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+    background: #d4af37;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Marukoya Logo">
+    <h1>MARUKOYA</h1>
+    <p>Fresh • Affordable • Student-Friendly Maruya</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#product">Product</a>
+    <a href="#customers">Customers</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+        <p>
+            Marukoya is a small-scale partnership food enterprise based in 
+            <strong>409 Bonifacio Street, Cogon East, Carmen, Cebu</strong>.
+        </p>
+        <p>
+            We specialize in freshly cooked maruya (banana fritters) 
+            served to students, teachers, and local residents.
+        </p>
+    </div>
+</section>
+
+<section id="product">
+    <h2>Our Product</h2>
+    <div class="card product-container">
+        
+        <img src="images/maruya.jpg" alt="Maruya Product Image">
+        
+        <div class="product-text">
+            <h3>Freshly Cooked Maruya</h3>
+            <p>✔ Made from locally sourced bananas, flour, sugar, and oil</p>
+            <p>✔ 100% Fresh Daily Production</p>
+            <p>✔ Nutritious & Energy-Giving</p>
+            <p class="price">₱15 per piece</p>
+            <p><strong>Promo:</strong> Buy 5, Get 1 Free</p>
+        </div>
+    </div>
+</section>
+
+<section id="customers">
+    <h2>Happy Customers</h2>
+    <p style="font-size:14px; font-style:italic; color:#555;">
+        Note: The customers here are satire and are only added for fun.
+    </p>
+
+    <div class="customer-container">
+        
+        <div class="customer-card">
+            <img src="images/customer1.jpg" alt="Customer 1">
+            <h4>Ray Valera</h4>
+            <p>
+                Tawang ng Tanghalan Punong Hurado
+            </p>
+        </div>
+
+        <div class="customer-card">
+            <img src="images/customer2.jpg" alt="Customer 2">
+            <h4>Lebron James</h4>
+            <p>
+                NBA Player
+            </p>
+        </div>
+
+        <div class="customer-card">
+            <img src="images/customer3.jpg" alt="Customer 3">
+            <h4>Thanos</h4>
+            <p>
+                Mad Titan
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+    <div class="card">
+        <p><strong>Address:</strong> 409 Bonifacio Street, Cogon East, Carmen, Cebu</p>
+        <p><strong>Email:</strong> marukoya2026@gmail.com</p>
+        <p>
+            <strong>Facebook Page:</strong>
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+                Visit our Facebook Page
+            </a>
+        </p>
+
+        <a href="mailto:marukoya2026@gmail.com" class="button">Email Us</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Marukoya | Gaan sa Bulsa, Bug-at sa Tiyan</p>
+</footer>
+
+</body>
+</html>
